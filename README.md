@@ -41,6 +41,7 @@ Software Engineering | Database Management | Python & Scripting | Problem Solvin
 ### Projects
 
 <!-- PROJECTS:START -->
+- [**trader-assist**](https://github.com/siklevis7/trader-assist) · Trading assistant for MetaTrader 5 plus a Strategy Tracker that tests 68 strategies on 201 markets. Free, not financial advice. · `Python`
 - [**scrobbler-for-bingers**](https://github.com/siklevis7/scrobbler-for-bingers) · Automatically mark what you watch in VLC and mpv as watched on Bingers · `Python`
 - [**aircrafty**](https://github.com/siklevis7/aircrafty) · 3D Model website for selected aircrafts · `JavaScript` · [Live](https://aircrafty.siklevis7.workers.dev/)
 - [**fams**](https://github.com/siklevis7/fams) · DEPLOYED FMS · `TypeScript` · [Live](https://fams-bay.vercel.app)
