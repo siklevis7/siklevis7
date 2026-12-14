@@ -20,12 +20,14 @@ LIVE = {
 }
 
 TOKEN = os.environ.get("GH_PAT", "").strip()
+# The workflow's own token only avoids the anonymous rate limit.
+AUTH = TOKEN or os.environ.get("GITHUB_TOKEN", "").strip()
 
 
 def get(url):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": USER}
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
+    if AUTH:
+        headers["Authorization"] = f"Bearer {AUTH}"
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers)) as resp:
         return json.load(resp)
 
